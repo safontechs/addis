@@ -1,0 +1,323 @@
+{
+  "version": 2,
+  "minAppVersion": 1,
+  "templates": [
+    {
+      "id": "ethio_gold_pop",
+      "name": "Ethio Gold",
+      "category": "Trending",
+      "textColorArgb": 4294953512,
+      "bgColorArgb": 3422552064,
+      "bgCornerRadiusDp": 10.0,
+      "strokeColorArgb": 4294953512,
+      "strokeWidthDp": 1.2,
+      "animationId": "cloud_bounce_in",
+      "minAppVersion": 1
+    },
+    {
+      "id": "tiktok_bold_white",
+      "name": "Social Bold",
+      "category": "Trending",
+      "textColorArgb": 4294967295,
+      "bgColorArgb": 4278190080,
+      "bgCornerRadiusDp": 8.0,
+      "strokeColorArgb": 0,
+      "strokeWidthDp": 0.0,
+      "animationId": "word_reveal_pop",
+      "minAppVersion": 1
+    },
+    {
+      "id": "neon_purple_vibe",
+      "name": "Neon Vibe",
+      "category": "Dynamic",
+      "textColorArgb": 4293848831,
+      "bgColorArgb": 3004680490,
+      "bgCornerRadiusDp": 12.0,
+      "strokeColorArgb": 4291568895,
+      "strokeWidthDp": 1.5,
+      "animationId": "cloud_slide_tilt",
+      "minAppVersion": 1
+    },
+    {
+      "id": "habesha_green_box",
+      "name": "Habesha Pop",
+      "category": "Trending",
+      "textColorArgb": 4294967295,
+      "bgColorArgb": 3422599220,
+      "bgCornerRadiusDp": 10.0,
+      "strokeColorArgb": 4278249100,
+      "strokeWidthDp": 1.4,
+      "animationId": "cloud_zoom_snap",
+      "minAppVersion": 1
+    }
+  ],
+  "animations": [
+    {
+      "id": "cloud_bounce_in",
+      "name": "Bounce Pro",
+      "category": "Trending",
+      "icon": "✨",
+      "durationMs": 650,
+      "revealMode": "NONE",
+      "easing": "OVERSHOOT",
+      "keyframes": [
+        { "fraction": 0.0, "alpha": 0.0, "scaleX": 0.3, "scaleY": 0.3 },
+        { "fraction": 0.65, "alpha": 1.0, "scaleX": 1.12, "scaleY": 1.12 },
+        { "fraction": 1.0, "alpha": 1.0, "scaleX": 1.0, "scaleY": 1.0 }
+      ],
+      "minAppVersion": 1
+    },
+    {
+      "id": "word_reveal_pop",
+      "name": "Word Pop",
+      "category": "Trending",
+      "icon": "💬",
+      "durationMs": 900,
+      "revealMode": "WORD_BY_WORD",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        { "fraction": 0.0, "alpha": 0.2, "scaleX": 0.9, "scaleY": 0.9 },
+        { "fraction": 1.0, "alpha": 1.0, "scaleX": 1.0, "scaleY": 1.0 }
+      ],
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_slide_tilt",
+      "name": "Slide Tilt",
+      "category": "Dynamic",
+      "icon": "🚀",
+      "durationMs": 600,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        { "fraction": 0.0, "alpha": 0.0, "offsetXFrac": -0.25, "rotationDeg": -6.0 },
+        { "fraction": 1.0, "alpha": 1.0, "offsetXFrac": 0.0, "rotationDeg": 0.0 }
+      ],
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_zoom_snap",
+      "name": "Zoom Snap",
+      "category": "Dynamic",
+      "icon": "⚡",
+      "durationMs": 500,
+      "revealMode": "NONE",
+      "easing": "OVERSHOOT",
+      "keyframes": [
+        { "fraction": 0.0, "alpha": 0.0, "scaleX": 1.6, "scaleY": 1.6 },
+        { "fraction": 1.0, "alpha": 1.0, "scaleX": 1.0, "scaleY": 1.0 }
+      ],
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_type_pro",
+      "name": "Type Pro",
+      "category": "Classic",
+      "icon": "⌨",
+      "durationMs": 1000,
+      "revealMode": "CHAR_TYPEWRITER",
+      "easing": "LINEAR",
+      "keyframes": [
+        { "fraction": 0.0, "alpha": 1.0 },
+        { "fraction": 1.0, "alpha": 1.0 }
+      ],
+      "minAppVersion": 1
+    }
+  ],
+  "filters": [
+    {
+      "id": "cloud_cinematic_gold",
+      "name": "Cine Gold",
+      "category": "Cinematic",
+      "redScale": 1.14,
+      "greenScale": 1.02,
+      "blueScale": 0.84,
+      "saturation": 1.1,
+      "contrast": 0.12,
+      "brightness": -0.03,
+      "previewStartColorArgb": 4294944000,
+      "previewEndColorArgb": 4284890368,
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_moody_noir",
+      "name": "Moody B&W",
+      "category": "Classic",
+      "redScale": 1.0,
+      "greenScale": 1.0,
+      "blueScale": 1.0,
+      "saturation": 0.0,
+      "contrast": 0.2,
+      "brightness": -0.04,
+      "previewStartColorArgb": 4283782485,
+      "previewEndColorArgb": 4279308561,
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_cyber_teal",
+      "name": "Cyber Teal",
+      "category": "Vivid",
+      "redScale": 0.86,
+      "greenScale": 1.08,
+      "blueScale": 1.18,
+      "saturation": 1.25,
+      "contrast": 0.1,
+      "brightness": 0.0,
+      "previewStartColorArgb": 4278255615,
+      "previewEndColorArgb": 4285989119,
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_sunset_peach",
+      "name": "Sunset",
+      "category": "Warm",
+      "redScale": 1.18,
+      "greenScale": 0.98,
+      "blueScale": 0.86,
+      "saturation": 1.15,
+      "contrast": 0.05,
+      "brightness": 0.04,
+      "previewStartColorArgb": 4294934352,
+      "previewEndColorArgb": 4292355422,
+      "minAppVersion": 1
+    }
+  ],
+  "effects": [
+    {
+      "id": "cloud_vhs_wobble",
+      "name": "VHS Dream",
+      "category": "Trending",
+      "posterizeFps": 18,
+      "wobbleAmplitude": 0.0055,
+      "wobbleWavelength": 32.0,
+      "wobbleSpeed": 2.8,
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_anime_10fps",
+      "name": "Anime 10fps",
+      "category": "Dynamic",
+      "posterizeFps": 10,
+      "wobbleAmplitude": 0.001,
+      "wobbleWavelength": 20.0,
+      "wobbleSpeed": 1.2,
+      "minAppVersion": 1
+    }
+  ],
+  "transitions": [
+    {
+      "id": "cloud_tr_flash_fast",
+      "name": "Flash Cut",
+      "category": "Light",
+      "engineType": "WHITE_FLASH",
+      "icon": "⚡",
+      "badgeColorArgb": 4294967295,
+      "durationMs": 350,
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_tr_cinema_fade",
+      "name": "Cinema Fade",
+      "category": "Light",
+      "engineType": "FADE_BLACK",
+      "icon": "🎬",
+      "badgeColorArgb": 4294953512,
+      "durationMs": 800,
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_tr_whip_left",
+      "name": "Whip Left",
+      "category": "Motion",
+      "engineType": "SLIDE_LEFT",
+      "icon": "⫷",
+      "badgeColorArgb": 4278249190,
+      "durationMs": 400,
+      "minAppVersion": 1
+    }
+  ],
+  "clipAnimations": [
+    {
+      "id": "cloud_ca_smooth_in",
+      "name": "Soft Open",
+      "category": "Fade",
+      "engineType": "FADE_IN",
+      "badgeColorArgb": 4278239141,
+      "durationMs": 700,
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_ca_punch_zoom",
+      "name": "Punch Zoom",
+      "category": "Zoom",
+      "engineType": "ZOOM_IN",
+      "badgeColorArgb": 4294929664,
+      "durationMs": 550,
+      "minAppVersion": 1
+    }
+  ],
+  "stickers": [
+    { "id": "cloud_st_ethio", "emoji": "🇪🇹", "label": "Ethiopia", "category": "Trending", "minAppVersion": 1 },
+    { "id": "cloud_st_crown", "emoji": "👑", "label": "Crown", "category": "Trending", "minAppVersion": 1 },
+    { "id": "cloud_st_sparkle", "emoji": "✨", "label": "Sparkle", "category": "Trending", "minAppVersion": 1 },
+    { "id": "cloud_st_bolt", "emoji": "⚡", "label": "Bolt", "category": "Reactions", "minAppVersion": 1 },
+    { "id": "cloud_st_clap", "emoji": "👏", "label": "Clap", "category": "Reactions", "minAppVersion": 1 },
+    { "id": "cloud_st_camera", "emoji": "📸", "label": "Camera", "category": "Social", "minAppVersion": 1 },
+    { "id": "cloud_st_subscribe", "emoji": "🔔", "label": "Bell", "category": "Social", "minAppVersion": 1 },
+    { "id": "cloud_st_mic", "emoji": "🎙️", "label": "Mic", "category": "Social", "minAppVersion": 1 }
+  ],
+  "backgrounds": [
+    {
+      "id": "cloud_bg_addis_gold",
+      "label": "Addis Gold",
+      "category": "Gradient",
+      "startColorArgb": 4280291616,
+      "midColorArgb": 4284890368,
+      "endColorArgb": 4294953512,
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_bg_neon_cyber",
+      "label": "Neon Cyber",
+      "category": "Gradient",
+      "startColorArgb": 4279175984,
+      "midColorArgb": 4285989119,
+      "endColorArgb": 4278249190,
+      "minAppVersion": 1
+    }
+  ],
+  "aiModels": [
+    {
+      "id": "builtin_mlkit_selfie",
+      "name": "Standard Person Cutout",
+      "subtitle": "Fast, lightweight, works offline out of the box.",
+      "sizeLabel": "Built-in",
+      "badge": "LITE",
+      "isBuiltIn": true,
+      "minAppVersion": 1
+    },
+    {
+      "id": "mediapipe_selfie_multiclass",
+      "name": "HD Portrait & Hair Cutout",
+      "subtitle": "High-precision multiclass segmentation for hair, clothes & edges.",
+      "sizeLabel": "16.4 MB",
+      "badge": "HD",
+      "isBuiltIn": false,
+      "downloadUrl": "https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/float32/latest/selfie_multiclass_256x256.tflite",
+      "fileName": "selfie_multiclass_256x256.tflite",
+      "minAppVersion": 1
+    },
+    {
+      "id": "deeplab_v3_object",
+      "name": "Object & Scene Cutout",
+      "subtitle": "Segments people, products, animals & foreground objects.",
+      "sizeLabel": "2.7 MB",
+      "badge": "PRO",
+      "isBuiltIn": false,
+      "downloadUrl": "https://storage.googleapis.com/mediapipe-models/image_segmenter/deeplab_v3/float32/latest/deeplab_v3.tflite",
+      "fileName": "deeplab_v3.tflite",
+      "minAppVersion": 1
+    }
+  ],
+  "fonts": []
+}
