@@ -1,0 +1,5336 @@
+{
+  "version": 2,
+  "items": [
+    {
+      "id": "html_anim_01",
+      "name": "መግጠም",
+      "category": "Trending",
+      "icon": "✨",
+      "durationMs": 1600,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "እንኳን|አደረሳችሁ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 86,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -28,
+            "topColor": "#fffaf0",
+            "botColor": "#e8cfae",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_UP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 70,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 24,
+            "topColor": "#ffffff",
+            "botColor": "#12a8ff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_DOWN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_02",
+      "name": "ብዥታ",
+      "category": "Trending",
+      "icon": "🌫",
+      "durationMs": 1600,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ሽሮ|እወዳለሁ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 100,
+            "baseXOffsetPx": -43,
+            "baseYOffsetPx": -25,
+            "topColor": "#fffdf0",
+            "botColor": "#b5a98a",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.65,
+            "enterAnim": "BLUR",
+            "fromDx": 210,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 14
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 70,
+            "baseXOffsetPx": 22,
+            "baseYOffsetPx": 30,
+            "topColor": "#dcea9c",
+            "botColor": "#2f7d22",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.65,
+            "enterAnim": "BLUR",
+            "fromDx": -210,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 14
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_03",
+      "name": "መሰረዝ",
+      "category": "Dynamic",
+      "icon": "✂",
+      "durationMs": 1800,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ኑሮ ተወደደ",
+        "hasWobbleDecay": false,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 76,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ff828c",
+            "botColor": "#dc2841",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": true,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.75,
+            "enterAnim": "STRIKE",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_04",
+      "name": "ቃል በቃል",
+      "category": "Trending",
+      "icon": "💬",
+      "durationMs": 1600,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ሴዶ|ይችላል|!",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 66,
+            "baseXOffsetPx": -83,
+            "baseYOffsetPx": 2,
+            "topColor": "#ffffff",
+            "botColor": "#e4e4e4",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_UP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 66,
+            "baseXOffsetPx": 34,
+            "baseYOffsetPx": 2,
+            "topColor": "#ffffff",
+            "botColor": "#e4e4e4",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.22,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_UP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 2,
+            "fontSizePx": 66,
+            "baseXOffsetPx": 130,
+            "baseYOffsetPx": 2,
+            "topColor": "#ffffff",
+            "botColor": "#e4e4e4",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.44,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_UP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_05",
+      "name": "መቀራረብ",
+      "category": "Dynamic",
+      "icon": "🤝",
+      "durationMs": 1800,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "እናቴ|ትሙት",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 72,
+            "baseXOffsetPx": -46,
+            "baseYOffsetPx": -16,
+            "topColor": "#ffc21a",
+            "botColor": "#8a3c00",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.55,
+            "enterAnim": "BLUR",
+            "fromDx": -210,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 10
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 86,
+            "baseXOffsetPx": 39,
+            "baseYOffsetPx": 22,
+            "topColor": "#ffffff",
+            "botColor": "#8f8f8f",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.55,
+            "enterAnim": "BLUR",
+            "fromDx": 210,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 10
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_06",
+      "name": "መንሸራተት",
+      "category": "Dynamic",
+      "icon": "💨",
+      "durationMs": 1600,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ችግኝ|አትንቀሉ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 70,
+            "baseXOffsetPx": -88,
+            "baseYOffsetPx": -22,
+            "topColor": "#6cffdc",
+            "botColor": "#009a76",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.45,
+            "enterAnim": "EASE_LEFT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 48,
+            "baseXOffsetPx": 57,
+            "baseYOffsetPx": 25,
+            "topColor": "#8fe8c4",
+            "botColor": "#176048",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.1,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_RIGHT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_07",
+      "name": "ማደግ",
+      "category": "Classic",
+      "icon": "📈",
+      "durationMs": 1500,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "አሁንም|ሲንግል ነህ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 70,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -27,
+            "topColor": "#aaffff",
+            "botColor": "#00b8cc",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.9,
+            "enterAnim": "SCALE_IN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 0.12,
+            "toScale": 1.0,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 40,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 27,
+            "topColor": "#9ff4ff",
+            "botColor": "#0093bd",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.9,
+            "enterAnim": "SCALE_IN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 0.12,
+            "toScale": 1.0,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_08",
+      "name": "ሮዝ glow",
+      "category": "Neon",
+      "icon": "💖",
+      "durationMs": 1300,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ባምቢ ሃበሻ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 66,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffd4fb",
+            "botColor": "#d860e0",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.35,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "glowColor": "#d860e0"
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_09",
+      "name": "መውረድ",
+      "category": "Classic",
+      "icon": "⬇",
+      "durationMs": 1600,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ቅዳሜ|ገበያ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 68,
+            "baseXOffsetPx": -48,
+            "baseYOffsetPx": 0,
+            "topColor": "#fffdf2",
+            "botColor": "#a89a78",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.3,
+            "enterAnim": "SCALE_IN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1.15,
+            "toScale": 1.0,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 58,
+            "baseXOffsetPx": 70,
+            "baseYOffsetPx": 18,
+            "topColor": "#ff45ff",
+            "botColor": "#b200c0",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 1.2,
+            "enterAnim": "EASE_DOWN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_10",
+      "name": "ቀይ መውደቅ",
+      "category": "Dynamic",
+      "icon": "🔴",
+      "durationMs": 1500,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "አባባ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 104,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ff5560",
+            "botColor": "#c4000c",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_UP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_11",
+      "name": "የብርቱካን መስመር",
+      "category": "Neon",
+      "icon": "🟠",
+      "durationMs": 1500,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ብሶ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 130,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffe23a",
+            "botColor": "#ff6a00",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": true,
+            "echoCount": 1,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.6,
+            "enterAnim": "SCALE_IN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1.4,
+            "toScale": 1.0,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_12",
+      "name": "ከታች መነሳት",
+      "category": "Neon",
+      "icon": "🟢",
+      "durationMs": 1500,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "በላ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 124,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#b6ff10",
+            "botColor": "#f6ffe0",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.55,
+            "enterAnim": "EASE_UP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 10,
+            "glowColor": "#9be000"
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_13",
+      "name": "አረንጓዴ ጭጋግ",
+      "category": "Classic",
+      "icon": "🌿",
+      "durationMs": 1600,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ጨበጠ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 110,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#f0ffd8",
+            "botColor": "#86e060",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.7,
+            "enterAnim": "BLUR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 18
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_14",
+      "name": "ድርብ መስመር",
+      "category": "Neon",
+      "icon": "〰",
+      "durationMs": 1600,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ጫላ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 124,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -15,
+            "topColor": "#ffffff",
+            "botColor": "#9a9a9a",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": true,
+            "echoCount": 3,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.8,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_15",
+      "name": "ቀለም ማዕበል",
+      "category": "Rainbow",
+      "icon": "🌈",
+      "durationMs": 2600,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ኢትዮጵያ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 104,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffffff",
+            "botColor": "#ff33cc",
+            "hueCycleSpeed": 170,
+            "hueBase": 300,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_LEFT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 14,
+            "gradColors": [
+              "#ff33cc",
+              "#ffcc33",
+              "#33ff99"
+            ]
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_16",
+      "name": "Rainbow",
+      "category": "Rainbow",
+      "icon": "🌈",
+      "durationMs": 2600,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ሰላሳለም",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 100,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffffff",
+            "botColor": "#ff0080",
+            "hueCycleSpeed": 190,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "gradColors": [
+              "#ff0080",
+              "#ffcc00",
+              "#00ff99",
+              "#0099ff"
+            ]
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_17",
+      "name": "ቀለም መቀየር",
+      "category": "Rainbow",
+      "icon": "🎨",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ትኑር",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 120,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffffff",
+            "botColor": "#33ff99",
+            "hueCycleSpeed": 220,
+            "hueBase": 100,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.45,
+            "enterAnim": "BACK_UP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 12
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_18",
+      "name": "የምሽት gradient",
+      "category": "Neon",
+      "icon": "🌆",
+      "durationMs": 1800,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "በቃ ገጠር ግባ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 86,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffffff",
+            "botColor": "#c020c0",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.55,
+            "enterAnim": "EASE_RIGHT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 10,
+            "gradColors": [
+              "#ffd23a",
+              "#ff3f8e",
+              "#9b00ff"
+            ]
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_19",
+      "name": "ማዕበል",
+      "category": "Character",
+      "icon": "🌊",
+      "durationMs": 2800,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ውብ ኢትዮጵያ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 96,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffffff",
+            "botColor": "#00d4ff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.5,
+            "enterAnim": "WAVE_CHAR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_20",
+      "name": "ፊደል መዝለል",
+      "category": "Character",
+      "icon": "🦘",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "እንኳን ደስ አለህ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 82,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#fff6a8",
+            "botColor": "#ff8a00",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.5,
+            "enterAnim": "JUMP_CHAR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_21",
+      "name": "ታይፕራይተር",
+      "category": "Classic",
+      "icon": "⌨",
+      "durationMs": 2600,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "አዲስ ነገር መጣ",
+        "hasWobbleDecay": false,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 78,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffffff",
+            "botColor": "#39ff88",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.5,
+            "enterAnim": "TYPEWRITER",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_22",
+      "name": "ኒዮን ብልጭታ",
+      "category": "Neon",
+      "icon": "⚡",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ክፍት ነው",
+        "hasWobbleDecay": false,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 108,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffffff",
+            "botColor": "#ff1fa8",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.5,
+            "enterAnim": "NEON_FLICKER",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "glowColor": "#ff1fa8"
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_23",
+      "name": "Glitch",
+      "category": "Dynamic",
+      "icon": "📺",
+      "durationMs": 2000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ተጠንቀቅ",
+        "hasWobbleDecay": false,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 108,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffffff",
+            "botColor": "#e0e0e0",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.5,
+            "enterAnim": "GLITCH",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_24",
+      "name": "ወርቅ ማብረቅ",
+      "category": "Trending",
+      "icon": "✨",
+      "durationMs": 2800,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "የክብር እንግዳ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 98,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffffff",
+            "botColor": "#c88a00",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.5,
+            "enterAnim": "SHIMMER",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "gradColors": [
+              "#a86b00",
+              "#e8ad20",
+              "#fffbe0",
+              "#e8ad20",
+              "#a86b00"
+            ],
+            "glowColor": "#ffd700"
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_25",
+      "name": "እሳት",
+      "category": "Character",
+      "icon": "🔥",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "በጣም ትኩስ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 92,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#fff3a0",
+            "botColor": "#ff4500",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.5,
+            "enterAnim": "FIRE_CHAR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "glowColor": "#ff4500"
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_26",
+      "name": "ተበትኖ መሰብሰብ",
+      "category": "Character",
+      "icon": "💫",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "አብረን እንሰራለን",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 80,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffffff",
+            "botColor": "#8a5cff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.5,
+            "enterAnim": "SCATTER_CHAR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_27",
+      "name": "የከዋክብት አቧራ",
+      "category": "Trending",
+      "icon": "🌟",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "መልካም ልደት",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "extraEffect": "STARS",
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 90,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#fffbe6",
+            "botColor": "#ffb830",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.6,
+            "enterAnim": "SCALE_IN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 0.85,
+            "toScale": 1.0,
+            "fromBlur": 0,
+            "glowColor": "#ffb830"
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_28",
+      "name": "Aurora",
+      "category": "Rainbow",
+      "icon": "🌌",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ተስፋ አለ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 108,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffffff",
+            "botColor": "#33ffcc",
+            "hueCycleSpeed": 90,
+            "hueBase": 160,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_UP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "gradColors": [
+              "#33ffcc",
+              "#3399ff",
+              "#cc33ff",
+              "#ff3399"
+            ]
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_29",
+      "name": "ከመስመር መውጣት",
+      "category": "Classic",
+      "icon": "📏",
+      "durationMs": 2600,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "አዲስ ምዕራፍ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "extraEffect": "CLIP_LINE_SLIDE",
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 84,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffffff",
+            "botColor": "#cfd8ff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.35,
+            "animDurationSec": 0.7,
+            "enterAnim": "EASE_UP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_30",
+      "name": "የስን፝ መገለጥ",
+      "category": "Classic",
+      "icon": "🎞",
+      "durationMs": 2800,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ውብ አገር",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "extraEffect": "CLIP_WIPE_X",
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 108,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffe7c2",
+            "botColor": "#ff4f81",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 1.3,
+            "enterAnim": "NONE",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "gradColors": [
+              "#ffd36e",
+              "#ff4f81",
+              "#7a5cff"
+            ]
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_31",
+      "name": "ሞገድ እዮ",
+      "category": "Neon",
+      "icon": "📡",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ድምፅ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "extraEffect": "ECHO_RINGS",
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 120,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffffff",
+            "botColor": "#38b6ff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.5,
+            "enterAnim": "ECHO_PULSE",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "glowColor": "#4df3ff"
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_32",
+      "name": "የልብ ምት",
+      "category": "Trending",
+      "icon": "❤",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "እወድሃለሁ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "extraEffect": "HEARTS",
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 100,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffd0da",
+            "botColor": "#ff1f4f",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.5,
+            "enterAnim": "HEARTBEAT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "glowColor": "#ff1f4f"
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_33",
+      "name": "ትልቅ ከታች",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ይህን|ሚስጥር",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 54,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -80,
+            "topColor": "#fff",
+            "botColor": "#ccc",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_DOWN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 150,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 35,
+            "topColor": "#ffe23a",
+            "botColor": "#ff8a00",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "SLAM",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_34",
+      "name": "ትልቅ ከላይ",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ገንዘብ|እንዴት ይሰራል",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 150,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -40,
+            "topColor": "#b9ff9a",
+            "botColor": "#39ff88",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 60,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 75,
+            "topColor": "#fff",
+            "botColor": "#ccc",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_UP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_35",
+      "name": "ሳጥን ማጉልበት",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ይህ|በጣም|አስፈላጊ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 60,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -100,
+            "topColor": "#fff",
+            "botColor": "#ccc",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_LEFT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 86,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#111111",
+            "botColor": "#111111",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "boxColor": "#ffe23a"
+          },
+          {
+            "lineIndex": 2,
+            "fontSizePx": 80,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 105,
+            "topColor": "#fff",
+            "botColor": "#ccc",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.24,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_RIGHT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_36",
+      "name": "ከላይ ያለ ቶቍ",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ነጻ|ስልጠና",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 140,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -30,
+            "topColor": "#fff",
+            "botColor": "#4df3ff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "SLAM",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 70,
+            "baseXOffsetPx": 40,
+            "baseYOffsetPx": 30,
+            "topColor": "#fff",
+            "botColor": "#fff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": -5.2,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "boxColor": "#ff2a4b"
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_37",
+      "name": "የተደረረበ ጥላ",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ስገተኛ|ስገተኛ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 140,
+            "baseXOffsetPx": -12,
+            "baseYOffsetPx": -18,
+            "topColor": "#a855f7",
+            "botColor": "#a855f7",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "BLUR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 140,
+            "baseXOffsetPx": 8,
+            "baseYOffsetPx": 6,
+            "topColor": "#fff",
+            "botColor": "#ccc",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_38",
+      "name": "ጦስት ደረጃ",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "አንድ|ሁለት|ሦስት!",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 60,
+            "baseXOffsetPx": -90,
+            "baseYOffsetPx": -110,
+            "topColor": "#fff",
+            "botColor": "#ccc",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 90,
+            "baseXOffsetPx": 20,
+            "baseYOffsetPx": -20,
+            "topColor": "#4df3ff",
+            "botColor": "#4df3ff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 2,
+            "fontSizePx": 140,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 100,
+            "topColor": "#ffe23a",
+            "botColor": "#ff2a4b",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.24,
+            "animDurationSec": 0.5,
+            "enterAnim": "SLAM",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_39",
+      "name": "ልዩ ዜና",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ሰበር|ዜና",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 80,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -55,
+            "topColor": "#fff",
+            "botColor": "#fff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_LEFT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "boxColor": "#ff2a4b"
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 130,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 75,
+            "topColor": "#fff",
+            "botColor": "#ccc",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_RIGHT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_40",
+      "name": "መስቅልያ",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "እውነት|ወይ|ውሸት",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 115,
+            "baseXOffsetPx": -50,
+            "baseYOffsetPx": -105,
+            "topColor": "#39ff88",
+            "botColor": "#39ff88",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_LEFT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 50,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#fff",
+            "botColor": "#ccc",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 2,
+            "fontSizePx": 115,
+            "baseXOffsetPx": 50,
+            "baseYOffsetPx": 110,
+            "topColor": "#ff2a4b",
+            "botColor": "#ff2a4b",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.24,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_RIGHT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_41",
+      "name": "ከሰማይ መውደቅ",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ትልቅ|ዜና",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 120,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -60,
+            "topColor": "#fff",
+            "botColor": "#bbb",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "DROP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 170,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 75,
+            "topColor": "#ff8a00",
+            "botColor": "#ff2a4b",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "DROP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_42",
+      "name": "ጨርቆ ማደግ",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ተመልከቱ|እስከመጨረሻ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 96,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -35,
+            "topColor": "#fff",
+            "botColor": "#ccc",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "BLUR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 58,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 60,
+            "topColor": "#ffe23a",
+            "botColor": "#ffe23a",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "BLUR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_43",
+      "name": "የተዘረጋ ሳጥን",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ደንበኞቻችን|እናመሰግናለን",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 62,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -50,
+            "topColor": "#111111",
+            "botColor": "#111111",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_LEFT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "boxColor": "#ffffff"
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 62,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 45,
+            "topColor": "#fff",
+            "botColor": "#fff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_RIGHT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "boxColor": "#a855f7"
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_44",
+      "name": "ባዶ ፊደል ደርብ",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ሞቴቭ|ሞቴሽን",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 150,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -25,
+            "topColor": "#fff",
+            "botColor": "#ccc",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": true,
+            "echoCount": 3,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_RIGHT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 90,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 60,
+            "topColor": "#ffe23a",
+            "botColor": "#ffe23a",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_45",
+      "name": "ሶስት ቀለም",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ተነሳ|ሥራ|አሸንፍ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 90,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -110,
+            "topColor": "#4df3ff",
+            "botColor": "#4df3ff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_LEFT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 110,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffe23a",
+            "botColor": "#ffe23a",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_RIGHT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 2,
+            "fontSizePx": 130,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 120,
+            "topColor": "#ff7ad9",
+            "botColor": "#ff2a4b",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.24,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_UP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_46",
+      "name": "ቀይ ማስጠንቀቂያ",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ተጠንቀቅ|ይህን አትሳት",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 120,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -35,
+            "topColor": "#fff",
+            "botColor": "#ff2a4b",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "SLAM",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 54,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 70,
+            "topColor": "#111111",
+            "botColor": "#111111",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 2.9,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_UP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "boxColor": "#ffe23a"
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_47",
+      "name": "ተያያዥ ጥቅስ",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ህለምህን|አትተው",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 84,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -45,
+            "topColor": "#dff6ff",
+            "botColor": "#4df3ff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_UP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 130,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 60,
+            "topColor": "#fff",
+            "botColor": "#ccc",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_DOWN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_48",
+      "name": "ትንሽ-ትልቅ-ትንሽ",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "እንዴት|1 ሚሊዮን|ማግኞት ይቻላል",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 52,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -95,
+            "topColor": "#fff",
+            "botColor": "#ccc",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "BLUR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 118,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#fff6a8",
+            "botColor": "#ffae00",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "SLAM",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 2,
+            "fontSizePx": 52,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 95,
+            "topColor": "#fff",
+            "botColor": "#ccc",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.24,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_UP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_49",
+      "name": "የስፖርት መግቢያ",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ታላቅ|ፍልሚያ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 130,
+            "baseXOffsetPx": -30,
+            "baseYOffsetPx": -60,
+            "topColor": "#ff8a00",
+            "botColor": "#ff8a00",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": true,
+            "echoCount": 2,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_LEFT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 150,
+            "baseXOffsetPx": 30,
+            "baseYOffsetPx": 65,
+            "topColor": "#fff",
+            "botColor": "#ff8a00",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_RIGHT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_50",
+      "name": "የፍቅር ጥንድ",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "እናት|ፍቅር",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 120,
+            "baseXOffsetPx": -60,
+            "baseYOffsetPx": -50,
+            "topColor": "#fff",
+            "botColor": "#ff9ac1",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "BLUR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 120,
+            "baseXOffsetPx": 60,
+            "baseYOffsetPx": 60,
+            "topColor": "#ff5c93",
+            "botColor": "#c3004f",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_51",
+      "name": "ጌም አሸናፊ",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ደረጃ|ተጠናቀቀ!",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 76,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -65,
+            "topColor": "#39ff88",
+            "botColor": "#39ff88",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_DOWN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 110,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 45,
+            "topColor": "#111111",
+            "botColor": "#111111",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": -2.9,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "SLAM",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "boxColor": "#39ff88"
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_52",
+      "name": "የመጨረሻ ጥሪ",
+      "category": "Multi-Line",
+      "icon": "🎬",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ሰብስክራይብ|ያድርጉ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 78,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -45,
+            "topColor": "#fff",
+            "botColor": "#fff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "boxColor": "#ff2a4b"
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 108,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 75,
+            "topColor": "#ffe23a",
+            "botColor": "#ffe23a",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.12,
+            "animDurationSec": 0.5,
+            "enterAnim": "DROP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_53",
+      "name": "AE Scale",
+      "category": "Pro AE",
+      "icon": "⚡",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ትልቅ ህልም",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 92,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#fcfade",
+            "botColor": "#4e7a2b",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.8,
+            "enterAnim": "SCALE_IN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 0.05,
+            "toScale": 1.0,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_54",
+      "name": "AE Rotation",
+      "category": "Pro AE",
+      "icon": "⚡",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ዙርያ ገባ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 92,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#f792f8",
+            "botColor": "#a000c0",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.8,
+            "enterAnim": "ROTATE_IN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 0.3,
+            "toScale": 1.0,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_55",
+      "name": "AE Spring 14",
+      "category": "Pro AE",
+      "icon": "⚡",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ዝለል በል",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 92,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffd23a",
+            "botColor": "#c4000c",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.8,
+            "enterAnim": "SPRING_CHAR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1.0,
+            "toScale": 1.0,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_56",
+      "name": "AE Bounce 15",
+      "category": "Pro AE",
+      "icon": "⚡",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ደስ ይላል",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 92,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#8ffff0",
+            "botColor": "#008a68",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.8,
+            "enterAnim": "BOUNCE_CHAR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1.0,
+            "toScale": 1.0,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_57",
+      "name": "AE Tracking",
+      "category": "Pro AE",
+      "icon": "⚡",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ሰፊ ዓለም",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 92,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffffff",
+            "botColor": "#12a0f0",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.8,
+            "enterAnim": "TRACKING_CHAR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1.0,
+            "toScale": 1.0,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_58",
+      "name": "AE Scale by Characters",
+      "category": "Pro AE",
+      "icon": "⚡",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "አንድ በአንድ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 92,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffe28a",
+            "botColor": "#d946ef",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.8,
+            "enterAnim": "SCALE_CHAR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1.0,
+            "toScale": 1.0,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_59",
+      "name": "AE Bounce Top",
+      "category": "Pro AE",
+      "icon": "⚡",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ከላይ መዝለል",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 92,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#c4b5fd",
+            "botColor": "#4f46e5",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.8,
+            "enterAnim": "BOUNCE_TOP_CHAR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1.0,
+            "toScale": 1.0,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_60",
+      "name": "AE Bounce Side",
+      "category": "Pro AE",
+      "icon": "⚡",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ከጎን መምጣት",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 92,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#fda4af",
+            "botColor": "#e11d48",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.8,
+            "enterAnim": "BOUNCE_SIDE_CHAR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1.0,
+            "toScale": 1.0,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_61",
+      "name": "AE Bounce Blur Track",
+      "category": "Pro AE",
+      "icon": "⚡",
+      "durationMs": 2400,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ፈጣን ትራክ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 92,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#93c5fd",
+            "botColor": "#1d4ed8",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0,
+            "animDurationSec": 0.8,
+            "enterAnim": "BOUNCE_BLUR_TRACK_CHAR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1.0,
+            "toScale": 1.0,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_62",
+      "name": "AM Clean White Effects",
+      "category": "Alight Motion",
+      "icon": "🎯",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "clean|White Text|Effects",
+        "hasWobbleDecay": false,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 92,
+            "baseXOffsetPx": -38,
+            "baseYOffsetPx": -65,
+            "topColor": "#ffffff",
+            "botColor": "#ffffff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "DROP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 46,
+            "baseXOffsetPx": 4,
+            "baseYOffsetPx": -1,
+            "topColor": "#ffffff",
+            "botColor": "#ffffff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.3,
+            "animDurationSec": 0.5,
+            "enterAnim": "DROP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 2,
+            "fontSizePx": 94,
+            "baseXOffsetPx": -3,
+            "baseYOffsetPx": 64,
+            "topColor": "#4f74ff",
+            "botColor": "#4f74ff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.55,
+            "animDurationSec": 0.5,
+            "enterAnim": "RISE",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_63",
+      "name": "AM Hero Text",
+      "category": "Alight Motion",
+      "icon": "🎯",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "Type your|here|Hero Text",
+        "hasWobbleDecay": false,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 36,
+            "baseXOffsetPx": -83,
+            "baseYOffsetPx": -52,
+            "topColor": "#ffffff",
+            "botColor": "#ffffff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "TYPEWRITER",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 36,
+            "baseXOffsetPx": 117,
+            "baseYOffsetPx": -52,
+            "topColor": "#ffffff",
+            "botColor": "#ffffff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.5,
+            "animDurationSec": 0.5,
+            "enterAnim": "TYPEWRITER",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 2,
+            "fontSizePx": 110,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 10,
+            "topColor": "#e64dff",
+            "botColor": "#e64dff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.3,
+            "animDurationSec": 0.5,
+            "enterAnim": "TYPEWRITER",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_64",
+      "name": "AM Fade Word Right",
+      "category": "Alight Motion",
+      "icon": "🎯",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "fade |word |right",
+        "hasWobbleDecay": false,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 66,
+            "baseXOffsetPx": -184,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffc400",
+            "botColor": "#ffc400",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_RIGHT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 66,
+            "baseXOffsetPx": -6,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffffff",
+            "botColor": "#ffffff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.35,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_RIGHT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 2,
+            "fontSizePx": 66,
+            "baseXOffsetPx": 176,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffffff",
+            "botColor": "#ffffff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.7,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_RIGHT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_65",
+      "name": "AM White Stack",
+      "category": "Alight Motion",
+      "icon": "🎯",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "White|clean|Text|Effects",
+        "hasWobbleDecay": false,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 44,
+            "baseXOffsetPx": -83,
+            "baseYOffsetPx": -90,
+            "topColor": "#ffffff",
+            "botColor": "#ffffff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 108,
+            "baseXOffsetPx": -3,
+            "baseYOffsetPx": -33,
+            "topColor": "#ffffff",
+            "botColor": "#ffffff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.2,
+            "animDurationSec": 0.5,
+            "enterAnim": "DROP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 2,
+            "fontSizePx": 36,
+            "baseXOffsetPx": 82,
+            "baseYOffsetPx": 20,
+            "topColor": "#ffffff",
+            "botColor": "#ffffff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.4,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 3,
+            "fontSizePx": 96,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 82,
+            "topColor": "#4f74ff",
+            "botColor": "#4f74ff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.55,
+            "animDurationSec": 0.5,
+            "enterAnim": "RISE",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_66",
+      "name": "AM Premium",
+      "category": "Alight Motion",
+      "icon": "🎯",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "efect|Premium|Text",
+        "hasWobbleDecay": false,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 46,
+            "baseXOffsetPx": 122,
+            "baseYOffsetPx": -60,
+            "topColor": "#ffffff",
+            "botColor": "#ffffff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.5,
+            "animDurationSec": 0.5,
+            "enterAnim": "BLUR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 14
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 112,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#0a7bff",
+            "botColor": "#b020ff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0,
+            "gradColors": [
+              "#0a7bff",
+              "#4a50ff",
+              "#b020ff",
+              "#7a3cff",
+              "#0a8cff"
+            ]
+          },
+          {
+            "lineIndex": 2,
+            "fontSizePx": 44,
+            "baseXOffsetPx": -108,
+            "baseYOffsetPx": 60,
+            "topColor": "#ffffff",
+            "botColor": "#ffffff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.6,
+            "animDurationSec": 0.5,
+            "enterAnim": "RISE",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_67",
+      "name": "AM Clean Bounce",
+      "category": "Alight Motion",
+      "icon": "🎯",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "Clean|Bounce",
+        "hasWobbleDecay": false,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 88,
+            "baseXOffsetPx": -20,
+            "baseYOffsetPx": -32,
+            "topColor": "#ffffff",
+            "botColor": "#ffffff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "BLUR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 14
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 106,
+            "baseXOffsetPx": 12,
+            "baseYOffsetPx": 42,
+            "topColor": "#ff5a00",
+            "botColor": "#ff5a00",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.35,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_68",
+      "name": "AM Devin Jatho",
+      "category": "Alight Motion",
+      "icon": "🎯",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "DEVIN JATHO|TEXT EFFECT",
+        "hasWobbleDecay": false,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 66,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -27,
+            "topColor": "#ffffff",
+            "botColor": "#ffffff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "EASE_RIGHT",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 62,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 36,
+            "topColor": "#35b4ff",
+            "botColor": "#35b4ff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.4,
+            "animDurationSec": 0.5,
+            "enterAnim": "RISE",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_69",
+      "name": "AM Blur Exposed Words",
+      "category": "Alight Motion",
+      "icon": "🎯",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "Blur |exposed |words",
+        "hasWobbleDecay": false,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": -1,
+            "fontSizePx": 58,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 0,
+            "topColor": "#ffffff",
+            "botColor": "#ffffff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "WORD_BLUR",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_70",
+      "name": "AM Beauty",
+      "category": "Alight Motion",
+      "icon": "🎯",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "the Beauty of|video editing",
+        "hasWobbleDecay": false,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 72,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -28,
+            "topColor": "#ffffff",
+            "botColor": "#ffffff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "DROP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 74,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 35,
+            "topColor": "#4a6cff",
+            "botColor": "#4a6cff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.5,
+            "animDurationSec": 0.5,
+            "enterAnim": "RISE",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_71",
+      "name": "AM Want This",
+      "category": "Alight Motion",
+      "icon": "🎯",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "WANT THIS|Alight motion |Preset??",
+        "hasWobbleDecay": false,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 100,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -55,
+            "topColor": "#ffd400",
+            "botColor": "#ff6a00",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 56,
+            "baseXOffsetPx": -96,
+            "baseYOffsetPx": 40,
+            "topColor": "#ffffff",
+            "botColor": "#ffffff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.4,
+            "animDurationSec": 0.5,
+            "enterAnim": "TYPEWRITER",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 2,
+            "fontSizePx": 56,
+            "baseXOffsetPx": 96,
+            "baseYOffsetPx": 40,
+            "topColor": "#4f74ff",
+            "botColor": "#4f74ff",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.74,
+            "delaySec": 0.75,
+            "animDurationSec": 0.5,
+            "enterAnim": "TYPEWRITER",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_72",
+      "name": "GR ግዙፍ ርዕስ",
+      "category": "Ethio Pro",
+      "icon": "🇪🇹",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "እነዚህን|ፕሪሚየም|የአማርኛ|ፎንቶች ይፈልጋሉ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 130,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -140,
+            "topColor": "#e4ffc4",
+            "botColor": "#2fd12a",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.66,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_DOWN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 96,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -38,
+            "topColor": "#e4ffc4",
+            "botColor": "#2fd12a",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.66,
+            "delaySec": 0.2,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_DOWN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 2,
+            "fontSizePx": 134,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 75,
+            "topColor": "#e4ffc4",
+            "botColor": "#2fd12a",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.66,
+            "delaySec": 0.4,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_DOWN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 3,
+            "fontSizePx": 50,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 165,
+            "topColor": "#ffffff",
+            "botColor": "#cfffc0",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.66,
+            "delaySec": 0.65,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_DOWN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_73",
+      "name": "GR ሳጥን",
+      "category": "Ethio Pro",
+      "icon": "🇪🇹",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ዋጋው|በተመጣጣኝ ዋጋ|እኛ ጋር ያገኙታል",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "extraEffect": "PILL_BOX",
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 88,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -90,
+            "topColor": "#ffffff",
+            "botColor": "#cfffc0",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.66,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_DOWN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 92,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 5,
+            "topColor": "#e4ffc4",
+            "botColor": "#2fd12a",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.66,
+            "delaySec": 0.4,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_DOWN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 2,
+            "fontSizePx": 66,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 100,
+            "topColor": "#ffffff",
+            "botColor": "#cfffc0",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.66,
+            "delaySec": 0.7,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_DOWN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_74",
+      "name": "GR Zoom",
+      "category": "Ethio Pro",
+      "icon": "🇪🇹",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "አዲስ|ዜና",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 120,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -70,
+            "topColor": "#e4ffc4",
+            "botColor": "#2fd12a",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.66,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 180,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 70,
+            "topColor": "#e4ffc4",
+            "botColor": "#2fd12a",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.66,
+            "delaySec": 0.3,
+            "animDurationSec": 0.5,
+            "enterAnim": "POP",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_75",
+      "name": "GR ነጭና አረንጓዴ",
+      "category": "Ethio Pro",
+      "icon": "🇪🇹",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ዛሬውኑ|ይመዝገቡ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 90,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -55,
+            "topColor": "#ffffff",
+            "botColor": "#cfffc0",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.66,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_DOWN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 140,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 50,
+            "topColor": "#e4ffc4",
+            "botColor": "#2fd12a",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.66,
+            "delaySec": 0.3,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_DOWN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    },
+    {
+      "id": "html_anim_76",
+      "name": "GR ሶስት ደረጃ",
+      "category": "Ethio Pro",
+      "icon": "🇪🇹",
+      "durationMs": 3000,
+      "revealMode": "NONE",
+      "easing": "EASE_OUT",
+      "keyframes": [
+        {
+          "fraction": 0.0,
+          "alpha": 0.0
+        },
+        {
+          "fraction": 1.0,
+          "alpha": 1.0
+        }
+      ],
+      "richSpec": {
+        "sampleText": "ይማሩ|ይለማመዱ|ያሸንፉ",
+        "hasWobbleDecay": true,
+        "hasExitFadeBlur": true,
+        "layers": [
+          {
+            "lineIndex": 0,
+            "fontSizePx": 80,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -110,
+            "topColor": "#ffffff",
+            "botColor": "#cfffc0",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.66,
+            "delaySec": 0.0,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_DOWN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 1,
+            "fontSizePx": 120,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": -5,
+            "topColor": "#e4ffc4",
+            "botColor": "#2fd12a",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.66,
+            "delaySec": 0.3,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_DOWN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          },
+          {
+            "lineIndex": 2,
+            "fontSizePx": 150,
+            "baseXOffsetPx": 0,
+            "baseYOffsetPx": 125,
+            "topColor": "#e4ffc4",
+            "botColor": "#2fd12a",
+            "hueCycleSpeed": 0,
+            "hueBase": 0,
+            "strokeOnly": false,
+            "echoCount": 0,
+            "strike": false,
+            "boxRotationDeg": 0,
+            "extrude": true,
+            "scaleXRatio": 0.66,
+            "delaySec": 0.6,
+            "animDurationSec": 0.5,
+            "enterAnim": "BACK_DOWN",
+            "fromDx": 0,
+            "fromDy": 0,
+            "fromScale": 1,
+            "toScale": 1,
+            "fromBlur": 0
+          }
+        ]
+      },
+      "minAppVersion": 1
+    }
+  ]
+}
