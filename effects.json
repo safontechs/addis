@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cloud_vhs_wobble",
+      "name": "VHS Dream",
+      "category": "Trending",
+      "posterizeFps": 18,
+      "wobbleAmplitude": 0.0055,
+      "wobbleWavelength": 32.0,
+      "wobbleSpeed": 2.8,
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_anime_10fps",
+      "name": "Anime 10fps",
+      "category": "Dynamic",
+      "posterizeFps": 10,
+      "wobbleAmplitude": 0.001,
+      "wobbleWavelength": 20.0,
+      "wobbleSpeed": 1.2,
+      "minAppVersion": 1
+    }
+  ]
+}

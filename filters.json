@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cloud_cinematic_gold",
+      "name": "Cine Gold",
+      "category": "Cinematic",
+      "redScale": 1.14,
+      "greenScale": 1.02,
+      "blueScale": 0.84,
+      "saturation": 1.1,
+      "contrast": 0.12,
+      "brightness": -0.03,
+      "previewStartColorArgb": 4294944000,
+      "previewEndColorArgb": 4284890368,
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_moody_noir",
+      "name": "Moody B&W",
+      "category": "Classic",
+      "redScale": 1.0,
+      "greenScale": 1.0,
+      "blueScale": 1.0,
+      "saturation": 0.0,
+      "contrast": 0.2,
+      "brightness": -0.04,
+      "previewStartColorArgb": 4283782485,
+      "previewEndColorArgb": 4279308561,
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_cyber_teal",
+      "name": "Cyber Teal",
+      "category": "Vivid",
+      "redScale": 0.86,
+      "greenScale": 1.08,
+      "blueScale": 1.18,
+      "saturation": 1.25,
+      "contrast": 0.1,
+      "brightness": 0.0,
+      "previewStartColorArgb": 4278255615,
+      "previewEndColorArgb": 4285989119,
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_sunset_peach",
+      "name": "Sunset",
+      "category": "Warm",
+      "redScale": 1.18,
+      "greenScale": 0.98,
+      "blueScale": 0.86,
+      "saturation": 1.15,
+      "contrast": 0.05,
+      "brightness": 0.04,
+      "previewStartColorArgb": 4294934352,
+      "previewEndColorArgb": 4292355422,
+      "minAppVersion": 1
+    }
+  ]
+}

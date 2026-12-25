@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "items": [
+    { "id": "cloud_st_ethio", "emoji": "🇪🇹", "label": "Ethiopia", "category": "Trending", "minAppVersion": 1 },
+    { "id": "cloud_st_crown", "emoji": "👑", "label": "Crown", "category": "Trending", "minAppVersion": 1 },
+    { "id": "cloud_st_sparkle", "emoji": "✨", "label": "Sparkle", "category": "Trending", "minAppVersion": 1 },
+    { "id": "cloud_st_bolt", "emoji": "⚡", "label": "Bolt", "category": "Reactions", "minAppVersion": 1 },
+    { "id": "cloud_st_clap", "emoji": "👏", "label": "Clap", "category": "Reactions", "minAppVersion": 1 },
+    { "id": "cloud_st_camera", "emoji": "📸", "label": "Camera", "category": "Social", "minAppVersion": 1 },
+    { "id": "cloud_st_subscribe", "emoji": "🔔", "label": "Bell", "category": "Social", "minAppVersion": 1 },
+    { "id": "cloud_st_mic", "emoji": "🎙️", "label": "Mic", "category": "Social", "minAppVersion": 1 }
+  ]
+}

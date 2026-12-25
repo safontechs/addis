@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cloud_tr_flash_fast",
+      "name": "Flash Cut",
+      "category": "Light",
+      "engineType": "WHITE_FLASH",
+      "icon": "⚡",
+      "badgeColorArgb": 4294967295,
+      "durationMs": 350,
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_tr_cinema_fade",
+      "name": "Cinema Fade",
+      "category": "Light",
+      "engineType": "FADE_BLACK",
+      "icon": "🎬",
+      "badgeColorArgb": 4294953512,
+      "durationMs": 800,
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_tr_whip_left",
+      "name": "Whip Left",
+      "category": "Motion",
+      "engineType": "SLIDE_LEFT",
+      "icon": "⫷",
+      "badgeColorArgb": 4278249190,
+      "durationMs": 400,
+      "minAppVersion": 1
+    }
+  ]
+}

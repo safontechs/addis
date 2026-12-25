@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cloud_ca_smooth_in",
+      "name": "Soft Open",
+      "category": "Fade",
+      "engineType": "FADE_IN",
+      "badgeColorArgb": 4278239141,
+      "durationMs": 700,
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_ca_punch_zoom",
+      "name": "Punch Zoom",
+      "category": "Zoom",
+      "engineType": "ZOOM_IN",
+      "badgeColorArgb": 4294929664,
+      "durationMs": 550,
+      "minAppVersion": 1
+    }
+  ]
+}

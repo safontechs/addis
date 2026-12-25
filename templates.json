@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "ethio_gold_pop",
+      "name": "Ethio Gold",
+      "category": "Trending",
+      "textColorArgb": 4294953512,
+      "bgColorArgb": 3422552064,
+      "bgCornerRadiusDp": 10.0,
+      "strokeColorArgb": 4294953512,
+      "strokeWidthDp": 1.2,
+      "animationId": "cloud_bounce_in",
+      "minAppVersion": 1
+    },
+    {
+      "id": "tiktok_bold_white",
+      "name": "Social Bold",
+      "category": "Trending",
+      "textColorArgb": 4294967295,
+      "bgColorArgb": 4278190080,
+      "bgCornerRadiusDp": 8.0,
+      "strokeColorArgb": 0,
+      "strokeWidthDp": 0.0,
+      "animationId": "word_reveal_pop",
+      "minAppVersion": 1
+    },
+    {
+      "id": "neon_purple_vibe",
+      "name": "Neon Vibe",
+      "category": "Dynamic",
+      "textColorArgb": 4293848831,
+      "bgColorArgb": 3004680490,
+      "bgCornerRadiusDp": 12.0,
+      "strokeColorArgb": 4291568895,
+      "strokeWidthDp": 1.5,
+      "animationId": "cloud_slide_tilt",
+      "minAppVersion": 1
+    },
+    {
+      "id": "habesha_green_box",
+      "name": "Habesha Pop",
+      "category": "Trending",
+      "textColorArgb": 4294967295,
+      "bgColorArgb": 3422599220,
+      "bgCornerRadiusDp": 10.0,
+      "strokeColorArgb": 4278249100,
+      "strokeWidthDp": 1.4,
+      "animationId": "cloud_zoom_snap",
+      "minAppVersion": 1
+    }
+  ]
+}

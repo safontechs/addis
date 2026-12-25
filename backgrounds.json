@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "cloud_bg_addis_gold",
+      "label": "Addis Gold",
+      "category": "Gradient",
+      "startColorArgb": 4280291616,
+      "midColorArgb": 4284890368,
+      "endColorArgb": 4294953512,
+      "minAppVersion": 1
+    },
+    {
+      "id": "cloud_bg_neon_cyber",
+      "label": "Neon Cyber",
+      "category": "Gradient",
+      "startColorArgb": 4279175984,
+      "midColorArgb": 4285989119,
+      "endColorArgb": 4278249190,
+      "minAppVersion": 1
+    }
+  ]
+}

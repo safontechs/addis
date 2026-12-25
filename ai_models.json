@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "builtin_mlkit_selfie",
+      "name": "Standard Person Cutout",
+      "subtitle": "Fast, lightweight, works offline out of the box.",
+      "sizeLabel": "Built-in",
+      "badge": "LITE",
+      "isBuiltIn": true,
+      "minAppVersion": 1
+    },
+    {
+      "id": "mediapipe_selfie_multiclass",
+      "name": "HD Portrait & Hair Cutout",
+      "subtitle": "High-precision multiclass segmentation for hair, clothes & edges.",
+      "sizeLabel": "16.4 MB",
+      "badge": "HD",
+      "isBuiltIn": false,
+      "downloadUrl": "https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/float32/latest/selfie_multiclass_256x256.tflite",
+      "fileName": "selfie_multiclass_256x256.tflite",
+      "minAppVersion": 1
+    },
+    {
+      "id": "deeplab_v3_object",
+      "name": "Object & Scene Cutout",
+      "subtitle": "Segments people, products, animals & foreground objects.",
+      "sizeLabel": "2.7 MB",
+      "badge": "PRO",
+      "isBuiltIn": false,
+      "downloadUrl": "https://storage.googleapis.com/mediapipe-models/image_segmenter/deeplab_v3/float32/latest/deeplab_v3.tflite",
+      "fileName": "deeplab_v3.tflite",
+      "minAppVersion": 1
+    }
+  ]
+}
