@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "minAppVersion": 1,
+  "modules": {
+    "templates": {
+      "url": "https://cdn.jsdelivr.net/gh/safontechs/addis@main/templates.json",
+      "version": 2
+    },
+    "animations": {
+      "url": "https://cdn.jsdelivr.net/gh/safontechs/addis@main/animations.json",
+      "version": 2
+    },
+    "filters": {
+      "url": "https://cdn.jsdelivr.net/gh/safontechs/addis@main/filters.json",
+      "version": 1
+    },
+    "effects": {
+      "url": "https://cdn.jsdelivr.net/gh/safontechs/addis@main/effects.json",
+      "version": 1
+    },
+    "transitions": {
+      "url": "https://cdn.jsdelivr.net/gh/safontechs/addis@main/transitions.json",
+      "version": 1
+    },
+    "clipAnimations": {
+      "url": "https://cdn.jsdelivr.net/gh/safontechs/addis@main/clip_animations.json",
+      "version": 1
+    },
+    "stickers": {
+      "url": "https://cdn.jsdelivr.net/gh/safontechs/addis@main/stickers.json",
+      "version": 3
+    },
+    "backgrounds": {
+      "url": "https://cdn.jsdelivr.net/gh/safontechs/addis@main/backgrounds.json",
+      "version": 1
+    },
+    "aiModels": {
+      "url": "https://cdn.jsdelivr.net/gh/safontechs/addis@main/ai_models.json",
+      "version": 1
+    },
+    "fonts": {
+      "url": "https://cdn.jsdelivr.net/gh/safontechs/addis@main/fonts.json",
+      "version": 1
+    }
+  }
+}
