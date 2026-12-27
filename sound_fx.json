@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "minAppVersion": 1,
+  "soundFx": [
+    {
+      "id": "whoosh",
+      "name": "Whoosh",
+      "category": "Swooshes",
+      "durationLabel": "00:01",
+      "audioUrl": "",
+      "synthId": "whoosh"
+    },
+    {
+      "id": "swoosh",
+      "name": "Swoosh Fast",
+      "category": "Swooshes",
+      "durationLabel": "00:01",
+      "audioUrl": "",
+      "synthId": "swoosh"
+    },
+    {
+      "id": "riser",
+      "name": "Riser Sweep",
+      "category": "Swooshes",
+      "durationLabel": "00:01",
+      "audioUrl": "",
+      "synthId": "riser"
+    },
+    {
+      "id": "pop",
+      "name": "Bubble Pop",
+      "category": "Pop & UI",
+      "durationLabel": "00:01",
+      "audioUrl": "",
+      "synthId": "pop"
+    },
+    {
+      "id": "click",
+      "name": "Crisp Click",
+      "category": "Pop & UI",
+      "durationLabel": "00:01",
+      "audioUrl": "",
+      "synthId": "click"
+    },
+    {
+      "id": "shutter",
+      "name": "Camera Shutter",
+      "category": "Pop & UI",
+      "durationLabel": "00:01",
+      "audioUrl": "",
+      "synthId": "shutter"
+    },
+    {
+      "id": "ding",
+      "name": "Bright Ding",
+      "category": "Bell & Chime",
+      "durationLabel": "00:01",
+      "audioUrl": "",
+      "synthId": "ding"
+    },
+    {
+      "id": "chime",
+      "name": "Sparkle Chime",
+      "category": "Bell & Chime",
+      "durationLabel": "00:01",
+      "audioUrl": "",
+      "synthId": "chime"
+    },
+    {
+      "id": "coin",
+      "name": "Coin Sparkle",
+      "category": "Bell & Chime",
+      "durationLabel": "00:01",
+      "audioUrl": "",
+      "synthId": "coin"
+    },
+    {
+      "id": "alert",
+      "name": "Notify Ping",
+      "category": "Bell & Chime",
+      "durationLabel": "00:01",
+      "audioUrl": "",
+      "synthId": "alert"
+    },
+    {
+      "id": "bass_drop",
+      "name": "Bass Drop",
+      "category": "Impact",
+      "durationLabel": "00:01",
+      "audioUrl": "",
+      "synthId": "bass_drop"
+    },
+    {
+      "id": "boom",
+      "name": "Punch Boom",
+      "category": "Impact",
+      "durationLabel": "00:01",
+      "audioUrl": "",
+      "synthId": "boom"
+    }
+  ]
+}

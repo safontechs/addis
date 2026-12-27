@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "minAppVersion": 1,
+  "sounds": [
+    {
+      "id": "motivational_ambient",
+      "title": "Motivational Pulse",
+      "artist": "Safon Audio",
+      "category": "Recommended",
+      "durationLabel": "00:12",
+      "coverColorHex": "#2E7D32",
+      "audioUrl": "",
+      "synthId": "music_motivational"
+    },
+    {
+      "id": "cinematic_rise",
+      "title": "Cinematic Horizon",
+      "artist": "Safon Studio",
+      "category": "Recommended",
+      "durationLabel": "00:12",
+      "coverColorHex": "#1565C0",
+      "audioUrl": "",
+      "synthId": "music_cinematic"
+    },
+    {
+      "id": "chill_lofi",
+      "title": "Midnight Lo-Fi",
+      "artist": "Safon Beats",
+      "category": "Recommended",
+      "durationLabel": "00:12",
+      "coverColorHex": "#6A1B9A",
+      "audioUrl": "",
+      "synthId": "music_lofi"
+    },
+    {
+      "id": "upbeat_vlog",
+      "title": "Sunny Vlog Groove",
+      "artist": "Safon Audio",
+      "category": "Recommended",
+      "durationLabel": "00:10",
+      "coverColorHex": "#EF6C00",
+      "audioUrl": "",
+      "synthId": "music_upbeat"
+    },
+    {
+      "id": "emotional_piano",
+      "title": "Soft Reflections",
+      "artist": "Safon Keys",
+      "category": "Recommended",
+      "durationLabel": "00:12",
+      "coverColorHex": "#37474F",
+      "audioUrl": "",
+      "synthId": "music_piano"
+    },
+    {
+      "id": "ethio_groove",
+      "title": "Addis Sunset",
+      "artist": "Safon Originals",
+      "category": "Recommended",
+      "durationLabel": "00:12",
+      "coverColorHex": "#00838F",
+      "audioUrl": "",
+      "synthId": "music_addis"
+    }
+  ]
+}
